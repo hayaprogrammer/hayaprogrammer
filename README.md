@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Haya 👋
 
-<!--
-**hayaprogrammer/hayaprogrammer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate passionate about web development
 
-Here are some ideas to get you started:
+## 🌱 What I'm learning
+- HTML & CSS
+- python
+- Back-End development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I want to build
+- A personal portfolio website
+- Small web projects to practice my skills
+
+## 🎯 My goals
+- Build real projects and share them here
+- Improve my problem-solving skills
+- Grow as a professional developer
+
+## 📫 Contact
+You can reach me through GitHub.
